@@ -96,7 +96,7 @@ python3 -m http.server 8000
    cd /var/www/html
    sudo vim index.html            # paste / edit the calculator code
    # or clone the repo and copy the files:
-   # sudo git clone https://github.com/<your-username>/<your-repo>.git /tmp/app
+   # sudo git clone https://github.com/tallavigneshwar/aws-ec2-calculator.git /tmp/app
    # sudo cp -r /tmp/app/* /var/www/html/
    ```
 
