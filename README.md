@@ -128,7 +128,7 @@ python3 -m http.server 8000
 
 ## Author
 
-Vigneshwar Talla – https://github.com/tallavigneshwar
+**Vigneshwar** Talla – https://github.com/tallavigneshwar
 
 ## License
 
